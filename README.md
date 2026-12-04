@@ -23,10 +23,10 @@ Set the following environment variables:
 To generate a CSV dictionary, run
 
 ```console
-uv run create_dict.py csv > ime.csv
+uv run --locked create_dict.py csv > ime.csv
 ```
 
-Run `uv run create_dict.py --help` for all options.
+Run `uv run --locked create_dict.py --help` for all options.
 
 Check the links below for instructions on setting up the IME for your specific operating system:
 
