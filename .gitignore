@@ -2,5 +2,6 @@
 *.txt
 *.csv
 !requirements.txt
+!/uv.lock
 .venv
 .mypy_cache

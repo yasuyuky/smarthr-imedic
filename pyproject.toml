@@ -5,7 +5,10 @@ description = "Add a short description here"
 authors = [
     { name = "yasuyuky", email = "yasuyuki.ymd@gmail.com" }
 ]
-dependencies = ["requests==2.34.2"]
+dependencies = [
+    "requests==2.32.5; python_version < '3.10'",
+    "requests==2.34.2; python_version >= '3.10'",
+]
 readme = "README.md"
 requires-python = ">= 3.9"
 
