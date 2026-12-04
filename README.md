@@ -10,7 +10,7 @@ Create an IME dictionary using the [SmartHR API](https://developer.smarthr.jp).
 ## Setup with uv
 
 ```console
-uv sync
+uv sync --locked
 ```
 
 # Usage
@@ -20,7 +20,13 @@ Set the following environment variables:
 - `SMARTHR_TENANT`
 - `SMARTHR_TOKEN`
 
-Refer to `python create_dict.py --help` for more information.
+To generate a CSV dictionary, run
+
+```console
+uv run create_dict.py csv > ime.csv
+```
+
+Run `uv run create_dict.py --help` for all options.
 
 Check the links below for instructions on setting up the IME for your specific operating system:
 
